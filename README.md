@@ -4,79 +4,85 @@
 
 <br>
 
-### JAVA BACKEND DEVELOPER
+<h1>JAVA BACKEND DEVELOPER</h1>
 
-*Building systems beyond the ordinary.*
+<h3><em>Building systems beyond the ordinary.</em></h3>
 
 <br>
 
-<a href="https://www.linkedin.com/in/shoraj-ghimire-b43514314/"><img src="https://img.shields.io/badge/LINKEDIN-D6A76B?style=flat-square&logo=linkedin&logoColor=171411" alt="LinkedIn"></a>
-<a href="mailto:shorajghm11@gmail.com"><img src="https://img.shields.io/badge/EMAIL-E9DCC8?style=flat-square&logo=gmail&logoColor=171411" alt="Email"></a>
-<a href="https://github.com/shorajgoat"><img src="https://img.shields.io/badge/GITHUB-D6A76B?style=flat-square&logo=github&logoColor=171411" alt="GitHub"></a>
-<a href="https://shorajghimire.com.np/"><img src="https://img.shields.io/badge/PORTFOLIO-C77B45?style=flat-square&logo=googlechrome&logoColor=171411" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/shoraj-ghimire-b43514314/"><img src="https://img.shields.io/badge/LINKEDIN-D6A76B?style=for-the-badge&logo=linkedin&logoColor=171411" alt="LinkedIn"></a>
+<a href="mailto:shorajghm11@gmail.com"><img src="https://img.shields.io/badge/EMAIL-E9DCC8?style=for-the-badge&logo=gmail&logoColor=171411" alt="Email"></a>
+<a href="https://github.com/shorajgoat"><img src="https://img.shields.io/badge/GITHUB-D6A76B?style=for-the-badge&logo=github&logoColor=171411" alt="GitHub"></a>
+<a href="https://shorajghimire.com.np/"><img src="https://img.shields.io/badge/PORTFOLIO-C77B45?style=for-the-badge&logo=googlechrome&logoColor=171411" alt="Portfolio"></a>
 
 <br><br>
 
-<sub>JAVA · BACKEND ENGINEERING · SYSTEM DESIGN · INDEPENDENT BUILDER</sub>
+<h4>JAVA &nbsp; · &nbsp; BACKEND ENGINEERING &nbsp; · &nbsp; SYSTEM DESIGN &nbsp; · &nbsp; INDEPENDENT BUILDER</h4>
 
 </div>
 
 ---
 
-## 01 / THE ENGINEER
+# 01 / THE ENGINEER
 
 I'm **Shoraj Ghimire**, a Java backend developer interested in engineering reliable software, designing scalable application architectures and building systems that solve real-world problems.
 
-My primary focus is backend development with Java and Spring Boot — from designing REST APIs and implementing business logic to working with databases, authentication and application infrastructure.
+My primary focus is backend development with **Java and Spring Boot** — from designing REST APIs and implementing business logic to working with databases, authentication and application infrastructure.
 
 Beyond conventional development, I enjoy taking ideas from concept to execution. I independently build software products, explore engineering challenges and continuously refine my understanding of how production software should be designed.
 
-**I believe good engineering is not just about making things work. It's about making them work well.**
+> **I believe good engineering is not just about making things work. It's about making them work well.**
 
 ---
 
-## 02 / TECHNICAL ARSENAL
+# 02 / TECHNICAL ARSENAL
 
-<sub>Technologies and tools used across my development projects.</sub>
+Technologies and tools used across my development projects.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**◈ LANGUAGES**
+<h2>◈ LANGUAGES</h2>
 
-<img src="https://skillicons.dev/icons?i=java,js" height="42" alt="Java and JavaScript">
+<img src="https://skillicons.dev/icons?i=java,js&perline=4" height="64" alt="Java and JavaScript">
 
-**◈ BACKEND ENGINEERING**
+<h2>◈ BACKEND ENGINEERING</h2>
 
-<img src="https://skillicons.dev/icons?i=spring" height="42" alt="Spring Boot">
+<img src="https://skillicons.dev/icons?i=spring" height="64" alt="Spring">
 
-- Spring Boot
-- REST API Development
-- Authentication & Authorization
-- JWT
-- Backend Architecture
+**Spring Boot**
+
+**REST API Development**
+
+**Authentication & Authorization**
+
+**JWT**
+
+**Backend Architecture**
 
 </td>
 <td width="50%" valign="top">
 
-**◈ DATABASES & INFRASTRUCTURE**
+<h2>◈ DATABASES & INFRASTRUCTURE</h2>
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker" height="42" alt="PostgreSQL, MySQL, Redis and Docker">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker&perline=4" height="64" alt="PostgreSQL, MySQL, Redis and Docker">
 
-- PostgreSQL
-- MySQL
-- Redis
-- Docker
+**PostgreSQL**
 
-**◈ DEVELOPMENT TOOLS**
+**MySQL**
 
-<img src="https://skillicons.dev/icons?i=maven,git,github,idea" height="42" alt="Maven, Git, GitHub and IntelliJ IDEA">
+**Redis**
 
-- Maven
-- Git & GitHub
-- Flyway
-- OpenAPI / Swagger
+**Docker**
+
+<h2>◈ DEVELOPMENT TOOLS</h2>
+
+<img src="https://skillicons.dev/icons?i=maven,git,github,idea&perline=4" height="64" alt="Maven, Git, GitHub and IntelliJ IDEA">
+
+**Maven · Git · GitHub**
+
+**Flyway · OpenAPI / Swagger**
 
 </td>
 </tr>
@@ -84,19 +90,19 @@ Beyond conventional development, I enjoy taking ideas from concept to execution.
 
 ---
 
-## 03 / ENGINEERED PROJECTS
+# 03 / ENGINEERED PROJECTS
 
-*Selected engineering work — from backend systems to independently developed products.*
+<sub>SELECTED WORK · BACKEND SYSTEMS · INDEPENDENT PRODUCTS</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 / PayFlow
+<h2>01 / PayFlow</h2>
 
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,redis" height="32" alt="Java, Spring, PostgreSQL and Redis">
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,redis&perline=4" height="48" alt="Java, Spring, PostgreSQL and Redis">
 
-**Wallet & Transaction Management System**
+<h3>WALLET & TRANSACTION MANAGEMENT</h3>
 
 A Java-based financial backend featuring wallet operations, secure transfers and transaction management, accompanied by a same-origin browser application.
 
@@ -108,16 +114,18 @@ A Java-based financial backend featuring wallet operations, secure transfers and
 - Transaction history
 - Database-backed business workflows
 
-<a href="https://github.com/shorajgoat/PayFlow">VIEW SOURCE CODE ↗</a>
+<br>
+
+<a href="https://github.com/shorajgoat/PayFlow"><strong>VIEW SOURCE CODE ↗</strong></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 02 / UberBackendChief
+<h2>02 / UberBackendChief</h2>
 
-<img src="https://skillicons.dev/icons?i=java,spring,mysql" height="32" alt="Java, Spring and MySQL">
+<img src="https://skillicons.dev/icons?i=java,spring,mysql&perline=4" height="48" alt="Java, Spring and MySQL">
 
-**Ride-Hailing Backend System**
+<h3>RIDE-HAILING BACKEND SYSTEM</h3>
 
 A Spring Boot application implementing the core backend workflows of a simplified ride-hailing platform.
 
@@ -129,18 +137,21 @@ A Spring Boot application implementing the core backend workflows of a simplifie
 - Backend business logic
 - Relational database integration
 
-<a href="https://github.com/shorajgoat/UberBackendChief">VIEW SOURCE CODE ↗</a>
+<br>
+
+<a href="https://github.com/shorajgoat/UberBackendChief"><strong>VIEW SOURCE CODE ↗</strong></a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 03 / BizFlow
+<h2>03 / BizFlow</h2>
 
-<img src="https://skillicons.dev/icons?i=java,spring,postgres" height="32" alt="Java, Spring and PostgreSQL">
+<img src="https://skillicons.dev/icons?i=java,spring,postgres&perline=4" height="48" alt="Java, Spring and PostgreSQL">
 
-**Jewellery Business Management System**
+<h3>JEWELLERY BUSINESS MANAGEMENT</h3>
 
 A REST-based backend designed to support jewellery business operations and organize essential business workflows.
 
@@ -152,16 +163,18 @@ A REST-based backend designed to support jewellery business operations and organ
 - Business reporting
 - PostgreSQL integration
 
-<a href="https://github.com/shorajgoat/BizFlow">VIEW SOURCE CODE ↗</a>
+<br>
+
+<a href="https://github.com/shorajgoat/BizFlow"><strong>VIEW SOURCE CODE ↗</strong></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 04 / Sakrepo
+<h2>04 / Sakrepo</h2>
 
-<img src="https://skillicons.dev/icons?i=java,spring,postgres" height="32" alt="Java, Spring and PostgreSQL">
+<img src="https://skillicons.dev/icons?i=java,spring,postgres&perline=4" height="48" alt="Java, Spring and PostgreSQL">
 
-**Independent SaaS Product**
+<h3>INDEPENDENT SAAS PRODUCT</h3>
 
 An independently developed SEO monitoring platform built to help SEO consultants and small agencies identify technical website issues before they become bigger problems.
 
@@ -173,24 +186,28 @@ An independently developed SEO monitoring platform built to help SEO consultants
 - Website incident visibility
 - Client-oriented reporting
 
-<a href="https://sakrepo.com">VISIT SAKREPO ↗</a>
+<br>
 
-<sub>Independent product · Commercial launch preparation</sub>
+<a href="https://sakrepo.com"><strong>VISIT SAKREPO ↗</strong></a>
+
+<sub>Commercial launch preparation</sub>
 
 </td>
 </tr>
+
 <tr>
 <td colspan="2" valign="top">
 
-### 05 / Personal Portfolio
+<h2>05 / Personal Portfolio</h2>
 
-<img src="https://skillicons.dev/icons?i=html,css,js" height="32" alt="HTML, CSS and JavaScript">
+<img src="https://skillicons.dev/icons?i=html,css,js&perline=4" height="48" alt="HTML, CSS and JavaScript">
 
-**Personal Website & Developer Presence**
+<h3>PERSONAL WEBSITE & DEVELOPER PRESENCE</h3>
 
 A responsive personal website showcasing my engineering background, selected projects and professional profile.
 
-<a href="https://shorajghimire.com.np/">VISIT WEBSITE ↗</a> &nbsp; · &nbsp; <a href="https://github.com/shorajgoat/portfolio">VIEW SOURCE CODE ↗</a>
+<a href="https://shorajghimire.com.np/"><strong>VISIT WEBSITE ↗</strong></a> &nbsp; · &nbsp;
+<a href="https://github.com/shorajgoat/portfolio"><strong>VIEW SOURCE CODE ↗</strong></a>
 
 </td>
 </tr>
@@ -198,60 +215,62 @@ A responsive personal website showcasing my engineering background, selected pro
 
 ---
 
-## 04 / BEYOND THE CODE
+# 04 / BEYOND THE CODE
 
 I don't want to limit myself to writing code that simply satisfies requirements.
 
 I'm interested in understanding the bigger picture — how systems are architected, how products are built, how engineering decisions affect reliability and how software creates actual value.
 
-Currently focused on:
+### CURRENTLY FOCUSED ON
 
 - Deepening my Java and Spring Boot expertise.
 - Improving backend architecture and database design.
 - Understanding production infrastructure and deployment.
 - Building independent software products from the ground up.
 
-*The goal is to become an engineer who can take an idea, understand the problem and build the system behind the solution.*
+> *The goal is to become an engineer who can take an idea, understand the problem and build the system behind the solution.*
 
 ---
 
-## 05 / THE FOUNDATION
+# 05 / THE FOUNDATION
 
-**TEXAS COLLEGE OF MANAGEMENT & IT**
+### TEXAS COLLEGE OF MANAGEMENT & IT
 
-Bachelor of Information Technology (Hons)
+**Bachelor of Information Technology (Hons)**
 
 Lincoln University Malaysia affiliation
 
 <br>
 
-**BROADWAY INFOSYS**
+### BROADWAY INFOSYS
 
-Java Training Certificate
+**Java Training Certificate**
 
 ---
 
-## 06 / OPEN TO OPPORTUNITIES
-
-I'm interested in connecting with developers, engineers and people building meaningful technology.
-
-Whether it's backend engineering, interesting software projects or an opportunity to collaborate, I'm always open to a conversation.
+# 06 / ESTABLISH CONTACT
 
 <div align="center">
 
 <br>
 
-### LET'S BUILD SOMETHING MEANINGFUL.
+<h1>LET'S BUILD SOMETHING MEANINGFUL.</h1>
 
-<a href="https://www.linkedin.com/in/shoraj-ghimire-b43514314/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-D6A76B?style=for-the-badge&logo=linkedin&logoColor=171411" alt="Connect on LinkedIn"></a>
+<h3><em>Every great idea begins somewhere.</em></h3>
 
-<a href="mailto:shorajghm11@gmail.com"><img src="https://img.shields.io/badge/GET_IN_TOUCH-E9DCC8?style=for-the-badge&logo=gmail&logoColor=171411" alt="Get in touch"></a>
+<br>
+
+<a href="https://www.linkedin.com/in/shoraj-ghimire-b43514314/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-D6A76B?style=for-the-badge&logo=linkedin&logoColor=171411" alt="LinkedIn"></a>
+
+<a href="mailto:shorajghm11@gmail.com"><img src="https://img.shields.io/badge/GET_IN_TOUCH-E9DCC8?style=for-the-badge&logo=gmail&logoColor=171411" alt="Email"></a>
 
 <br><br>
 
-<sub>SHORAJ GHIMIRE</sub>
+<h3>SHORAJ GHIMIRE</h3>
 
-**BUILD WITH INTENTION.**
+<strong>BUILD WITH INTENTION.</strong>
+
+<br>
 
 <sub>JAVA BACKEND DEVELOPER · NEPAL</sub>
 
