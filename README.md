@@ -1,97 +1,104 @@
 <div align="center">
-
-# SHORAJ GHIMIRE
-
-**JAVA BACKEND DEVELOPER**
-
-I build practical backend systems with Java and Spring Boot — from secure APIs and transactional workflows to database-driven products.
-
-<a href="https://github.com/shorajgoat"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" height="28"></a>
-<a href="https://www.linkedin.com/in/shoraj-ghimire-746593242/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="28"></a>
-<a href="mailto:shorajghm11@email.com"><img src="https://img.shields.io/badge/Email-7C8492?style=flat-square&logo=gmail&logoColor=white" alt="Email" height="28"></a>
-<a href="https://shorajghimire.com.np/"><img src="https://img.shields.io/badge/Portfolio-7C8492?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" height="28"></a>
-
+  <img src="./assets/shoraj-hero.svg" alt="Shoraj Ghimire — Java Backend Developer, Software Engineer, SaaS Builder" width="100%">
+  <br>
+  <p><em>Building systems. Solving problems. Creating products.</em></p>
+  <p><strong>JAVA BACKEND DEVELOPER&nbsp; · &nbsp;SOFTWARE ENGINEER&nbsp; · &nbsp;SAAS BUILDER</strong></p>
+  <p>
+    <a href="https://www.linkedin.com/in/shoraj-ghimire-b43514314/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="18" height="18" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;
+    <a href="mailto:shorajghm11@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" height="18" alt="Email"></a>&nbsp;&nbsp;&nbsp;
+    <a href="https://github.com/shorajgoat"><img src="https://cdn.simpleicons.org/github/C9D1D9" width="18" height="18" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;
+    <a href="https://shorajghimire.com.np/"><img src="https://cdn.simpleicons.org/googlechrome/C9D1D9" width="18" height="18" alt="Portfolio"></a>
+  </p>
+  <p><sub><a href="https://www.linkedin.com/in/shoraj-ghimire-b43514314/">LINKEDIN</a>&nbsp; · &nbsp;<a href="mailto:shorajghm11@gmail.com">EMAIL</a>&nbsp; · &nbsp;<a href="https://github.com/shorajgoat">GITHUB</a>&nbsp; · &nbsp;<a href="https://shorajghimire.com.np/">PORTFOLIO</a></sub></p>
 </div>
 
 ---
 
-## <img src="https://api.iconify.design/lucide/user-round.svg?color=%23a88a59" width="20" height="20" alt="About"> About
+## ◈ THE PERSON BEHIND THE CODE
 
-My work centres on Java backend engineering, Spring Boot applications, REST API development and database-driven systems. I enjoy shaping practical requirements into useful, maintainable software, with an emphasis on secure workflows and clear architecture.
+I'm a Java backend developer focused on building reliable applications, secure APIs and practical software systems. I enjoy solving engineering problems, designing backend architectures and turning ideas into working products.
 
-## <img src="https://api.iconify.design/lucide/code-xml.svg?color=%23a88a59" width="20" height="20" alt="Technical expertise"> Technical Expertise
+Alongside my technical projects, I'm independently building software products and continuously improving my engineering skills.
 
-Technology logos below reflect tools and languages present in my repositories.
+## ◈ THE ARSENAL
 
-<p>
-  <img src="https://cdn.simpleicons.org/java/7C8492" width="28" height="28" alt="Java" title="Java">
-  <img src="https://cdn.simpleicons.org/springboot/7C8492" width="28" height="28" alt="Spring Boot" title="Spring Boot">
-  <img src="https://cdn.simpleicons.org/postgresql/7C8492" width="28" height="28" alt="PostgreSQL" title="PostgreSQL">
-  <img src="https://cdn.simpleicons.org/mysql/7C8492" width="28" height="28" alt="MySQL" title="MySQL">
-  <img src="https://cdn.simpleicons.org/redis/7C8492" width="28" height="28" alt="Redis" title="Redis">
-  <img src="https://cdn.simpleicons.org/docker/7C8492" width="28" height="28" alt="Docker" title="Docker">
-  <img src="https://cdn.simpleicons.org/git/7C8492" width="28" height="28" alt="Git" title="Git">
-  <img src="https://cdn.simpleicons.org/github/7C8492" width="28" height="28" alt="GitHub" title="GitHub">
-  <img src="https://cdn.simpleicons.org/javascript/7C8492" width="28" height="28" alt="JavaScript" title="JavaScript">
-  <img src="https://cdn.simpleicons.org/html5/7C8492" width="28" height="28" alt="HTML5" title="HTML5">
-  <img src="https://cdn.simpleicons.org/css3/7C8492" width="28" height="28" alt="CSS3" title="CSS3">
-  <img src="https://cdn.simpleicons.org/apachemaven/7C8492" width="28" height="28" alt="Maven" title="Maven">
-  <img src="https://cdn.simpleicons.org/junit5/7C8492" width="28" height="28" alt="JUnit 5" title="JUnit 5">
-</p>
+*Selected from technologies documented in my projects; not every tool is used in every project.*
 
-<sub>Java · Spring Boot · PostgreSQL · MySQL · Redis · Docker · Git · GitHub · JavaScript · HTML5 · CSS3 · Maven · JUnit 5</sub>
+| 01 — LANGUAGES | 02 — BACKEND ENGINEERING |
+|:--|:--|
+| <img src="https://cdn.simpleicons.org/java/ED8B00" width="20" height="20" alt="Java"> Java&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="20" height="20" alt="JavaScript"> JavaScript&nbsp;&nbsp; SQL | <img src="https://cdn.simpleicons.org/springboot/6DB33F" width="20" height="20" alt="Spring Boot"> Spring Boot&nbsp;&nbsp; · &nbsp;JPA&nbsp;&nbsp; · &nbsp;REST APIs&nbsp;&nbsp; · &nbsp;JWT authentication |
+| 03 — DATA & INFRASTRUCTURE | 04 — ENGINEERING TOOLS |
+| <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="20" height="20" alt="PostgreSQL"> PostgreSQL&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/mysql/4479A1" width="20" height="20" alt="MySQL"> MySQL&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/redis/DC382D" width="20" height="20" alt="Redis"> Redis&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/docker/2496ED" width="20" height="20" alt="Docker"> Docker | <img src="https://cdn.simpleicons.org/git/F05032" width="20" height="20" alt="Git"> Git&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/github/C9D1D9" width="20" height="20" alt="GitHub"> GitHub&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/apachemaven/C71A36" width="20" height="20" alt="Maven"> Maven&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/junit5/25A162" width="20" height="20" alt="JUnit 5"> JUnit 5 |
 
-## <img src="https://api.iconify.design/lucide/layers-2.svg?color=%23a88a59" width="20" height="20" alt="Projects"> Selected Projects
+## ◈ THE WORK
 
-A selection of backend systems and independent software work.
+*Five projects. Practical systems, thoughtful engineering, and products built to solve real problems.*
 
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h3><img src="https://api.iconify.design/lucide/wallet.svg?color=%23a88a59" width="18" height="18" alt="Wallet"> PayFlow</h3>
-      <p>Wallet and transfer backend with a same-origin browser application.</p>
-      <p>JWT authentication, wallet operations, idempotent transfers, concurrency controls, transaction history and real-time notifications.</p>
-      <sub>Java · Spring Boot · PostgreSQL · Redis · Kafka</sub><br><br>
-      <a href="https://github.com/shorajgoat/payflow">View repository ↗</a>
+      <h3>01 &nbsp; ◉ &nbsp; PayFlow</h3>
+      <p>A Java and Spring Boot wallet and transfer backend with a same-origin browser application.</p>
+      <ul><li>JWT authentication and account access</li><li>Wallet deposits, withdrawals and transfers</li><li>Idempotency, transaction history and concurrency controls</li></ul>
+      <sub>JAVA · SPRING BOOT · POSTGRESQL · REDIS</sub><br><br>
+      <a href="https://github.com/shorajgoat/payflow">VIEW REPOSITORY ↗</a>
     </td>
     <td valign="top" width="50%">
-      <h3><img src="https://api.iconify.design/lucide/car-front.svg?color=%23a88a59" width="18" height="18" alt="Car"> UberBackendChief</h3>
-      <p>A ride-hailing backend for rider, driver and ride workflows.</p>
-      <p>Driver registration and availability, nearby-driver matching, ride lifecycle, wallet payments, refunds and ratings.</p>
-      <sub>Java · Spring Boot · MySQL</sub><br><br>
-      <a href="https://github.com/shorajgoat/UberBackendChief">View repository ↗</a>
+      <h3>02 &nbsp; ◉ &nbsp; UberBackendChief</h3>
+      <p>A Java and Spring Boot backend for a simplified ride-hailing platform.</p>
+      <ul><li>Rider signup and driver workflows</li><li>Nearby-driver matching and ride lifecycle</li><li>Wallet payments, refunds and ride ratings</li></ul>
+      <sub>JAVA · SPRING BOOT · MYSQL</sub><br><br>
+      <a href="https://github.com/shorajgoat/UberBackendChief">VIEW REPOSITORY ↗</a>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <h3><img src="https://api.iconify.design/lucide/building-2.svg?color=%23a88a59" width="18" height="18" alt="Building"> BizFlow</h3>
-      <p>Jewellery-business operations across inventory, sales and reporting.</p>
-      <p>Product, supplier and customer workflows, stock-aware purchases, transactional sales, settlements and business reports.</p>
-      <sub>Java · Spring Boot · PostgreSQL</sub><br><br>
-      <a href="https://github.com/shorajgoat/BizFlow">View repository ↗</a>
+      <h3>03 &nbsp; ◉ &nbsp; BizFlow</h3>
+      <p>A jewellery-business operations platform spanning inventory, sales and reporting.</p>
+      <ul><li>Products, suppliers, customers and stock</li><li>Purchase, sales and customer settlement workflows</li><li>Daily and monthly business reports</li></ul>
+      <sub>JAVA · SPRING BOOT · POSTGRESQL</sub><br><br>
+      <a href="https://github.com/shorajgoat/BizFlow">VIEW REPOSITORY ↗</a>
     </td>
     <td valign="top" width="50%">
-      <h3><img src="https://api.iconify.design/lucide/search.svg?color=%23a88a59" width="18" height="18" alt="Search"> Sakrepo</h3>
-      <p>Technical SEO monitoring and reporting for consultants and small agencies.</p>
-      <p>Scheduled website checks, Search Console context and client-ready reports with delivery tracking.</p>
-      <sub>Java · Spring Boot · PostgreSQL</sub><br><br>
-      <a href="https://github.com/shorajgoat/sakrepo">View repository ↗</a> · <a href="https://sakrepo.com">Website ↗</a>
+      <h3>04 &nbsp; ◉ &nbsp; Sakrepo</h3>
+      <p>An independently built SEO-monitoring SaaS for consultants and small agencies.</p>
+      <ul><li>Technical website checks and incident monitoring</li><li>Google Search Console context</li><li>Client-ready reports and delivery tracking</li></ul>
+      <sub>JAVA · SPRING BOOT · POSTGRESQL</sub><br><br>
+      <a href="https://github.com/shorajgoat/sakrepo">VIEW REPOSITORY ↗</a>&nbsp; · &nbsp;<a href="https://sakrepo.com">VISIT WEBSITE ↗</a><br>
+      <sub>Preparing for commercial launch.</sub>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <h3><img src="https://api.iconify.design/lucide/monitor.svg?color=%23a88a59" width="18" height="18" alt="Monitor"> Portfolio</h3>
-      <p>A responsive personal website presenting my work, skills and contact information.</p>
-      <sub>HTML5 · CSS3 · JavaScript</sub><br><br>
-      <a href="https://github.com/shorajgoat/portfolio">View repository ↗</a> · <a href="https://shorajgoat.github.io/portfolio/">Live website ↗</a>
+    <td colspan="2" align="center">
+      <table width="50%"><tr><td valign="top">
+        <h3>05 &nbsp; ◉ &nbsp; Personal Portfolio</h3>
+        <p>A responsive personal website presenting my background, interests and development work.</p>
+        <ul><li>Personal introduction and portfolio</li><li>Project and skills showcase</li><li>Contact information</li></ul>
+        <sub>HTML · CSS · JAVASCRIPT</sub><br><br>
+        <a href="https://github.com/shorajgoat/portfolio">VIEW REPOSITORY ↗</a>&nbsp; · &nbsp;<a href="https://shorajghimire.com.np/">VISIT WEBSITE ↗</a>
+      </td></tr></table>
     </td>
   </tr>
 </table>
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23a88a59" width="20" height="20" alt="Currently building"> Currently Building
+## ◈ BEYOND THE CODE
 
-Continuing to develop independent software products, including Sakrepo, while sharpening my backend engineering skills through hands-on work.
+> I'm continuously improving my backend engineering skills, developing independent products and exploring better ways to build reliable software.
 
-## <img src="https://api.iconify.design/lucide/mail.svg?color=%23a88a59" width="20" height="20" alt="Contact"> Contact
+## ◈ THE FOUNDATION
 
-<a href="mailto:shorajghm11@email.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%23a88a59" width="18" height="18" alt="Email"></a> [Email](mailto:shorajghm11@email.com) · <a href="https://www.linkedin.com/in/shoraj-ghimire-746593242/"><img src="https://cdn.simpleicons.org/linkedin/7C8492" width="18" height="18" alt="LinkedIn"></a> [LinkedIn](https://www.linkedin.com/in/shoraj-ghimire-746593242/) · <a href="https://shorajghimire.com.np/"><img src="https://api.iconify.design/lucide/globe-2.svg?color=%237c8492" width="18" height="18" alt="Website"></a> [Website](https://shorajghimire.com.np/)
+**Texas College of Management & IT**  ·  Bachelor of Information Technology (Hons)  ·  Lincoln University Malaysia affiliation  
+**Broadway Infosys**  ·  Java Training Certificate
+
+## ◈ LET'S CONNECT
+
+Have an interesting idea or opportunity? Let's connect.
+
+<p>
+  <a href="https://www.linkedin.com/in/shoraj-ghimire-b43514314/">LINKEDIN</a>&nbsp; · &nbsp;
+  <a href="mailto:shorajghm11@gmail.com">EMAIL</a>&nbsp; · &nbsp;
+  <a href="https://shorajghimire.com.np/">PORTFOLIO</a>&nbsp; · &nbsp;
+  <a href="https://github.com/shorajgoat">GITHUB</a>
+</p>
+
+<p><sub>SHORAJ GHIMIRE &nbsp;·&nbsp; BUILD WITH INTENTION.</sub></p>
